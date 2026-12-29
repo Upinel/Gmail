@@ -16,6 +16,12 @@ This is an unofficial personal project. It is not affiliated with or endorsed by
 
 The Gmail menu shows the current memory use and has "Free Memory Now" (⇧⌘R) and the "Unload in Background" submenu.
 
+## Install
+
+Download `Gmail.app.zip` from the [latest release](https://github.com/Upinel/Gmail/releases/latest), unzip it, and move `Gmail.app` to `/Applications`. It is a universal app for Apple silicon and Intel Macs on macOS 13 or later.
+
+The app is not notarized by Apple, so macOS blocks it on first launch. Open it once, then go to System Settings → Privacy & Security and choose "Open Anyway". Or build it yourself as below.
+
 ## Build
 
 Requires macOS 13 or later and Xcode (or the Xcode command line tools).
